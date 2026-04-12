@@ -19,6 +19,10 @@ public class StoreApplication {
 
         var notificationManager = context.getBean(NotificationManagerService.class);
         notificationManager.sendNotification();
+
+        var user = new User();
+
+
 	}
 
 

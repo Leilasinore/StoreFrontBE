@@ -16,3 +16,20 @@ BEAN LIFECYCLE
 - we can hook on to the lifecycle of each of a bean and perform certain actions eg initializing resources or cleaning them up
 - eg @PostConstruct,,when we add that annotation to a method we are telling sping do this after this bean is initialized,,,eg open database connections etc
 - eg PreDestroy ,, ,,, do this before a bean is destroyed,,eg release rsoucres like database connections,threads etc
+
+Entities
+1 step to creating our domain models is creating entities
+an entity is a class that represents a database table,each instance of the class represents a row in our database,,then we can work with java objects instead of writing row sequel
+
+Builder design pattern,,, use @Builder annotation on the User entity class
+var user = User.builder()
+               .name("John")
+               .password("password")
+               .build()
+
+Lombok for removing the boiler code,,,
+-- generate getters and setters,
+-- create the constructor
+@AllArgsConstructor
+@NoArgsConstructor
+
